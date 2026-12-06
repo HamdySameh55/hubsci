@@ -1,0 +1,7 @@
+# GitHub language statistics: report this repository as a C# project.
+# These rules only affect GitHub's language detection. They do not affect
+# the build, the ASP.NET Core app, or the static assets in wwwroot.
+*.css     linguist-detectable=false
+*.js      linguist-detectable=false
+*.html    linguist-detectable=false
+*.cshtml  linguist-detectable=false
